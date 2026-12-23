@@ -1,0 +1,23 @@
+# Build tools and downloads, kept beside the project but never published
+/.tools/
+
+# Held back until Spelunkr's creator has agreed: it follows the rules in their site's code
+/engine/
+/app/src/main/jniLibs/
+
+# Build output
+/target/
+/build/
+/app/build/
+.gradle/
+.kotlin/
+local.properties
+
+# Signing keys
+*.jks
+*.keystore
+keystore.properties
+
+# Apps and screenshots from testing
+*.apk
+/shots/
