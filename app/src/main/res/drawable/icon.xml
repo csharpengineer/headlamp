@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A headlamp shining to the right. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path android:fillColor="#1C0A57" android:pathData="M0,0h96v96h-96z" />
+    <path android:fillColor="#C25A00" android:pathData="M46,40 L96,16 L96,80 L46,56z" />
+    <path android:fillColor="#FFFF00" android:pathData="M46,42 L96,30 L96,66 L46,54z" />
+    <path android:fillColor="#2A4FB0" android:pathData="M8,40h20v16h-20z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M26,32h22v32h-22z" />
+    <path android:fillColor="#FFFF00" android:pathData="M31,37h12v22h-12z" />
+</vector>

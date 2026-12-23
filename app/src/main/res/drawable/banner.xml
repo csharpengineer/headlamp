@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The wide tile TVs show: the lamp, and HEADLAMP in block letters. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <path android:fillColor="#1C0A57" android:pathData="M0,0h320v180h-320z" />
+    <path android:fillColor="#C25A00" android:pathData="M112,56 L320,14 L320,112 L112,78z" />
+    <path android:fillColor="#FFFF00" android:pathData="M112,60 L320,38 L320,90 L112,74z" />
+    <path android:fillColor="#2A4FB0" android:pathData="M44,56h34v24h-34z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M76,44h36v48h-36z" />
+    <path android:fillColor="#FFFF00" android:pathData="M84,52h20v32h-20z" />
+    <path
+        android:pathData="M40,126v32M40,142h18M58,126v32 M86,126h-16v32h16M70,142h14 M98,158v-32h18v32M98,144h18 M128,126v32h8l10,-8v-16l-10,-8z M158,126v32h16 M186,158v-32h18v32M186,144h18 M216,158v-32l11,14l11,-14v32 M250,158v-32h18v17h-18"
+        android:strokeWidth="6"
+        android:strokeColor="#FFFF00" />
+</vector>

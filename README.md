@@ -13,6 +13,25 @@ Spelunkr's own TV app is its website, full screen. On a budget TV that can be sl
 
 ## Status
 
-Early. The guide and player are being built.
+Early, but working on the TV it was built for: a TCL 50Q550F (Fire OS 8, 1.8 GB of memory).
 
-The schedule engine works out what is on each channel at any moment. It is written in Rust and is **not in this repository yet**: it follows the rules in Spelunkr's site code, so it will be published only if Spelunkr's creator is happy with that. Until then this repository does not build a working app on its own.
+- A guide for every channel, driven by the remote
+- Video that joins each programme part-way through, as broadcast
+- The channels either side kept ready, so flipping is quick
+
+The schedule engine works out what is on each channel at any moment. It is written in Rust and is **not in this repository yet**: it follows the rules in Spelunkr's site code, so it will be published only if Spelunkr's creator is happy with that. Until then the code here does not make a working app on its own.
+
+## Remote
+
+| Button | In the guide | While watching |
+|---|---|---|
+| Up / Down | Choose a channel | Change channel |
+| Left / Right | Look earlier or later | Show what's on |
+| Select | Watch | Back to the guide |
+| Menu | About and credits | Back to the guide |
+| Back | Exit | Back to the guide |
+| Play/Pause | Pause | Pause |
+
+## Credits
+
+Lettering is [VT323](https://fonts.google.com/specimen/VT323) by Peter Hull, under the SIL Open Font License.
